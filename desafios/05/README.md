@@ -3,6 +3,6 @@
 **Dificuldade:** Médio  
 **Pontuação de referência:** 15
 
-# Calcule média, mediana, desvio-padrão, quartis e outliers ignorando NA.
+# Calcule média, mediana, desvio-padrão, quartis e outliers.
 # Mantenha os nomes dos objetos do script inicial.
 
