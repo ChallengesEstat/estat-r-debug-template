@@ -5,7 +5,7 @@ funcionarios <- data.frame(
 classificacao <- character()
 for (i in 1:nrow(funcionarios)) {
   if (funcionarios$produtividade[i] >= 80) classificacao[i] <- "Alta"
-  else if (funcionarios$produtividade[i] > 60) classificacao[i] <- "Média"
+  else if (funcionarios$produtividade[i] > 40) classificacao[i] <- "Média"
   else classificacao[i] <- "Baixa"
 }
 funcionarios$classificacao <- classificacao
