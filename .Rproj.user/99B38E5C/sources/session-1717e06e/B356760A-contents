@@ -1,0 +1,5 @@
+.Rhistory
+.RData
+logs/*
+!logs/.gitkeep
+.DS_Store
