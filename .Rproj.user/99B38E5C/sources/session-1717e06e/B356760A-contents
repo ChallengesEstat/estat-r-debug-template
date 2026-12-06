@@ -1,6 +1,0 @@
-.Rhistory
-.RData
-logs/*
-.Rproj.user
-!logs/.gitkeep
-.DS_Store
